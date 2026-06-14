@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Naomix" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Force light theme colors even in dark mode to keep consistency -->
+        <item name="android:windowBackground">@color/naomix_bg</item>
+        <item name="colorPrimary">@color/naomix_primary</item>
+        <item name="colorSecondary">@color/naomix_card</item>
+        <item name="colorAccent">@color/naomix_accent</item>
+    </style>
+</resources>

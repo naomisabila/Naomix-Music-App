@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Naomix" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="android:windowBackground">@color/naomix_bg</item>
+        <item name="colorPrimary">@color/naomix_primary</item>
+        <item name="colorSecondary">@color/naomix_card</item>
+        <item name="colorAccent">@color/naomix_accent</item>
+    </style>
+
+    <style name="RoundedImageView">
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="CircleImageView">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="RoundedImageViewLarge">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="Theme.Naomix" parent="Base.Theme.Naomix" />
+</resources>
